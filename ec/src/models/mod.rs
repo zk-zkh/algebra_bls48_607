@@ -1,6 +1,7 @@
 use ark_ff::{Field, PrimeField, Zero};
 
 pub mod bls12;
+pub mod bls48;
 pub mod bn;
 pub mod bw6;
 pub mod mnt4;

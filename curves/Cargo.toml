@@ -43,6 +43,9 @@ members = [
 
     "starkcurve",
     "jq255s",
+
+    "bls48_607",
+    "ed_on_bls48_607",
 ]
 resolver = "2"
 
@@ -69,6 +72,8 @@ ark-algebra-bench-templates =  { version = "0.6.0", path = "../bench-templates",
 
 ark-bls12-377 = { version = "0.6.0", path = "./bls12_377", default-features = false }
 ark-bls12-381 = { version = "0.6.0", path = "./bls12_381", default-features = false }
+ark-bls48-607 = { version = "0.6.0", path = "./bls48_607", default-features = false }
+ark-ed-on-bls48-607 = { version = "0.6.0", path = "./ed_on_bls48_607", default-features = false }
 ark-ed-on-cp6-782 = { version = "0.6.0", path = "./ed_on_cp6_782", default-features = false }
 ark-bn254 = { version = "0.6.0", path = "./bn254", default-features = false }
 ark-mnt4-298 = { version = "0.6.0", path = "./mnt4_298", default-features = false }

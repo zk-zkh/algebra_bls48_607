@@ -1,0 +1,37 @@
+[package]
+name = "ark-bls48-607"
+workspace = ".."
+version.workspace = true
+authors.workspace = true
+description = "The BLS48-607 pairing-friendly elliptic curve"
+homepage.workspace = true
+repository.workspace = true
+documentation = "https://docs.rs/ark-bls48-607/"
+keywords.workspace = true
+categories.workspace = true
+include.workspace = true
+license.workspace = true
+edition.workspace = true
+
+[dependencies]
+ark-ff = { workspace = true }
+ark-ec = { workspace = true }
+ark-std = { workspace = true }
+ark-serialize = { workspace = true }
+
+[dev-dependencies]
+ark-algebra-test-templates = { workspace = true }
+ark-algebra-bench-templates = { workspace = true }
+
+[features]
+default = [ "curve" ]
+std = [ "ark-std/std", "ark-ff/std", "ark-ec/std" ]
+
+curve = [ "scalar_field" ]
+scalar_field = []
+asm = [ "ark-ff/asm" ]
+
+[[bench]]
+name = "bls48_607"
+path = "benches/bls48_607.rs"
+harness = false

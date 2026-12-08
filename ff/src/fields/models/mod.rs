@@ -13,13 +13,24 @@ pub use self::fp3::*;
 pub mod fp4;
 pub use self::fp4::*;
 
+pub mod fp4_2over2;
+
 pub mod fp6_2over3;
 
 pub mod fp6_3over2;
 pub use self::fp6_3over2::*;
 
+pub mod fp8_2over4;
+pub use self::fp8_2over4::*;
+
 pub mod fp12_2over3over2;
 pub use self::fp12_2over3over2::*;
+
+pub mod fp24_3over8;
+pub use self::fp24_3over8::*;
+
+pub mod fp48_2over3over8;
+pub use self::fp48_2over3over8::*;
 
 #[macro_use]
 pub mod quadratic_extension;
